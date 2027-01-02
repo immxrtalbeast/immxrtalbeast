@@ -1,16 +1,12 @@
-# Filipp Lavrushko
+<img src="assets/banner.svg" width="100%" alt="Filipp Lavrushko, Senior Backend Developer in fintech">
 
-Go backend developer. Remote (B2B contract) or relocation, Europe and Asia.
+Currently working as a Senior Backend Developer at a fintech company.
 
-**Stack:** Go, PostgreSQL, gRPC, REST, Docker
+### Stack
 
-## Selected projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Language and APIs: Go, gRPC, REST, WebSocket; Data: PostgreSQL, Redis, Apache Kafka, Amazon S3; Infrastructure: Docker, Kubernetes, AWS, GitLab CI; Observability: OpenTelemetry, Prometheus, Grafana">
+</picture>
 
-- **[Video conferencing](https://github.com/immxrtalbeast/axenix_conf)** (1st place, hackathon, Oct 2025, team project). Co-built the Go backend: WebSocket signaling for WebRTC calls, join-by-link rooms, guest access and chat.
-- **Flagman** (1st place, Human Hack Pro, Apr 2025). Built the Go backend: company accounts and invites, document delivery, signing confirmed by a one-time code, notifications.
-
-6 prize finishes in hackathons and IT competitions.
-
-## Contact
-
-[flavrushko.dev](https://flavrushko.dev) · [Telegram](https://t.me/dev_c0dys) · hello@flavrushko.dev
+[flavrushko.dev](https://flavrushko.dev) · [Telegram](https://t.me/dev_c0dys) · [Email](mailto:hello@flavrushko.dev)
