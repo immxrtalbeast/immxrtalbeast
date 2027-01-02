@@ -1,89 +1,16 @@
-<!-- Анимированный титульный баннер -->
-<h1 align="center"> 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&duration=3000&pause=500&color=27A0F7&center=true&vCenter=true&width=500&height=60&lines=Hi;I+build;On" alt="Typing SVG">
-  </a>
+# Filipp Lavrushko
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=500&color=27A0F7&center=true&vCenter=true&width=800&height=50&lines=I'm+Filipp;Microservices;Golang;" alt="Титульный баннер">
-</div>
-</h1>
+Go backend developer. Remote (B2B contract) or relocation, Europe and Asia.
 
+**Stack:** Go, PostgreSQL, gRPC, REST, Docker
 
-###
+## Selected projects
 
-<div align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge" height="35" alt="postgresql logo"  />
-  <img width="2" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge" height="35" alt="docker logo"  />
-  <img width="2" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=for-the-badge" height="35" alt="go logo"  />
-  <img width="2" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge" height="35" alt="linux logo"  />
-  <img width="2" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=black&style=for-the-badge" height="35" alt="postman logo"  />
-  <img width="2" />
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=black&style=for-the-badge" height="35" alt="gitlab logo"  />
-  <img width="2" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=black&style=for-the-badge" height="35" alt="grafana logo"  />
-  <img width="2" />
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white&style=for-the-badge" height="35" alt="prometheus logo"  />
-  <img width="2" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white&style=for-the-badge" height="35" alt="redis logo"  />
-  <img width="2" />
-  <img src="https://img.shields.io/badge/Apache Kafka-231F20?logo=apachekafka&logoColor=white&style=for-the-badge" height="35" alt="apachekafka logo"  />
-</div>
+- **[Video conferencing](https://github.com/immxrtalbeast/axenix_conf)** (1st place, hackathon, Oct 2025, team project). Co-built the Go backend: WebSocket signaling for WebRTC calls, join-by-link rooms, guest access and chat.
+- **Flagman** (1st place, Human Hack Pro, Apr 2025). Built the Go backend: company accounts and invites, document delivery, signing confirmed by a one-time code, notifications.
 
-###
+6 prize finishes in hackathons and IT competitions.
 
+## Contact
 
-<!-- Анимированные иконки контактов -->
-### 🔍️ Contact me 
-
-<div align="left">
-  <a href="https://t.me/c0dys" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" height="30" alt="telegram"  />
-</div>
-
-###
-
-
-
-### 🤝 About me
-
-```text
-💻 Specialization: Backend development with Golang
-🚀 Interests: Microservices, highload
-📚 Learning RN: Kubernetes, RabbitMQ, GRPC
-```
-
-
-###
-
-<!--START_SECTION:waka-->
-
-```go
-Total Time: 626 hrs 11 mins
-
-Go                229 hrs 39 mins       >>>>>>>>-----------------   33.11 %
-Python            160 hrs 18 mins       >>>>>>-------------------   23.11 %
-Markdown          76 hrs 14 mins        >>>----------------------   10.99 %
-Other             67 hrs 32 mins        >>-----------------------   09.74 %
-YAML              29 hrs 54 mins        >------------------------   04.31 %
-```
-
-<!--END_SECTION:waka-->
-
-
-###
-
-<br clear="both">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/immxrtalbeast/immxrtalbeast/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/immxrtalbeast/immxrtalbeast/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/immxrtalbeast/immxrtalbeast/output/pacman-contribution-graph.svg">
-</picture>
-
-###
-
-
+[flavrushko.dev](https://flavrushko.dev) · [Telegram](https://t.me/dev_c0dys) · hello@flavrushko.dev
